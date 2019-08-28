@@ -23,7 +23,7 @@
 | manufacturing and storage of combustible goods (<150 kg/m2) | lognorm   | 1180 | 861.4   | 0.73 | [1]       |
 | manufacturing and storage of combustible goods (>150 kg/m2) | lognorm   | 9920 | 8531.2  | 0.86 | [1]       |
 
-HEAT RELEASE#  RATE DENSITY: fire_hrrpua
+# HEAT RELEASE RATE DENSITY: fire_hrrpua
 
 | Occupancy Type              | dist_type | Lbound | Ubound | COV | Reference |
 |-----------------------------|-----------|--------|--------|-----|-----------|
@@ -44,7 +44,7 @@ HEAT RELEASE#  RATE DENSITY: fire_hrrpua
 
 # REFERENCE
 
-[1] Table A.5 in PD 7974-1:2019
-[2] Table E.4 in BS EN 1991-1-2
-[3] Table E.5 in BS EN 1991-1-2:2002
-[4] Table A.4 in PD 7974:2019
+[1] Table A.5 in PD 7974-1:2019  
+[2] Table E.4 in BS EN 1991-1-2  
+[3] Table E.5 in BS EN 1991-1-2:2002  
+[4] Table A.4 in PD 7974:2019  
