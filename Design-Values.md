@@ -1,4 +1,4 @@
-# FUEL DENSITY: fire_load_density
+# Fuel Load Density
 
 | Occupancy Type                                              | dist_type | Mean | SD      | COV  | Reference |
 |-------------------------------------------------------------|-----------|------|---------|------|-----------|
@@ -23,7 +23,7 @@
 | manufacturing and storage of combustible goods (<150 kg/m2) | lognorm   | 1180 | 861.4   | 0.73 | [1]       |
 | manufacturing and storage of combustible goods (>150 kg/m2) | lognorm   | 9920 | 8531.2  | 0.86 | [1]       |
 
-# HEAT RELEASE RATE DENSITY: fire_hrrpua
+# Heat Release Rate
 
 | Occupancy Type              | dist_type | Lbound | Ubound | COV | Reference |
 |-----------------------------|-----------|--------|--------|-----|-----------|
@@ -42,7 +42,7 @@
 | industrial                  | uniform   | 90     | 620    | -   | [4]       |
 | storage/stacked commodities | uniform   | 400    | 20000  | -   | [4]       |
 
-# REFERENCE
+# Reference
 
 [1] Table A.5 in PD 7974-1:2019  
 [2] Table E.4 in BS EN 1991-1-2  
