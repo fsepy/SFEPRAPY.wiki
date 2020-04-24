@@ -49,6 +49,7 @@ This section documents useful design values that may used as inputs for running 
 ## Reference
 
 \* Actual data given in mean and value at 80th percentile. The presented numbers are calculated based upon these given data.
+
 [1] Table A.5 in PD 7974-1:2019  
 [2] Table E.4 in BS EN 1991-1-2  
 [3] Table E.5 in BS EN 1991-1-2:2002  
