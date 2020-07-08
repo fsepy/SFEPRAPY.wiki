@@ -13,7 +13,7 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 > 1 - Travelling fire only;  
 > 2 - EC parametric fire, German Annex;  
 > 3 - Option 0 and 1 as above; or  
-> 4 - Option 2 and 2 as above.  
+> 4 - Option 2 and 1 as above.  
 
 `n_simulations`: int
 > Should be an integer greater or equal to1.
