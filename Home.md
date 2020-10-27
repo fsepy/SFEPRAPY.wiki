@@ -2,13 +2,13 @@
 
 ## Table of contents
 
-[Design Values](Design%20Values.md)
+[Design Values](Design%20Values)
 
-[Random Distributions](sfeprapy.func.mcs_gen%20Introduction.md)
+[Random Distributions](sfeprapy.func.mcs_gen%20Introduction)
 
-[MCS0 Introduction](sfeprapy.mcs0%20Introduction.md)
+[MCS0 Introduction](sfeprapy.mcs0%20Introduction)
 
-[MCS0 Problem Definition](sfeprapy.mcs0%20Problem%20Definition.md)
+[MCS0 Problem Definition](sfeprapy.mcs0%20Problem%20Definition)
 
 ## Overview
 
