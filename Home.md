@@ -10,6 +10,8 @@
 
 [MCS0 Problem Definition](sfeprapy.mcs0%20Problem%20Definition)
 
+[Useful Unicode Characters](Useful%20Unicode%20Characters)
+
 ## Overview
 
 The structural fire resistance of buildings is often determined through the application of guidance documents or defined in prescriptive requirements. Probabilistic risk assessment (PRA) provides an alternative framework within which it is possible to assess the appropriate fire resistance in terms of time-equivalence. Typically, PRA studies require several building specific stochastic parameters as inputs and involve a multitude of calculation iterations to assess an output variable distribution (in an un-biased manner). However, it can be difficult to adopt PRA in design due to limitations with the current available engineering tools. This paper describes a library of a probabilistic functions written in Python that can be used to estimate the distribution of fire severities expected within an enclosure for a given scenario. The application of the Python library is illustrated by an exemplar 18 m tall office building design case, where the required structural fire resistance is computed based upon the (conditional) reliability targets underpinning BS 9999.
