@@ -19,7 +19,7 @@ This section documents useful design values that may used as inputs for running 
 | shopping centre                                             | gumbel_r     | 600  | 180     | 0.30 | Table E.4 in BS EN 1991-1-2       |
 | cinema theatre*                                             | gumbel_r     | 300  | 75      | 0.25 | Table E.4 in BS EN 1991-1-2       |
 | public transport*                                           | gumbel_r     | 100  | 87.29   | 0.87 | Table E.4 in BS EN 1991-1-2       |
-| fast foot outlet                                            | lognorm      | 526  | 320.86  | 0.61 | Table A.5 in PD 7974-1:2019       |
+| fast food outlet                                            | lognorm      | 526  | 320.86  | 0.61 | Table A.5 in PD 7974-1:2019       |
 | clothing store                                              | lognorm      | 393  | 165.06  | 0.42 | Table A.5 in PD 7974-1:2019       |
 | restaurant                                                  | lognorm      | 298  | 190.72  | 0.64 | Table A.5 in PD 7974-1:2019       |
 | kitchen                                                     | lognorm      | 314  | 160.14  | 0.51 | Table A.5 in PD 7974-1:2019       |
