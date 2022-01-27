@@ -5,6 +5,10 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 
 `case_name`: str
 > A name for the case/compartment. Should be unique among all cases. This may be used in post-processing when combining time equivalence results.
+> File naming guidelines are:
+>- A case name can be up to 255 characters long and can contain spaces, letters, numbers, and underscores;
+>- File names should be as descriptive and meaningful as possible;
+>- Avoid using these characters when you are naming cases: / \ " ' * ; - ? [ ] ( ) ~ ! $ { } &lt > # @ & |
 
 `fire_mode`: int
 > Should be an integer from 0 to 4, inclusive.
