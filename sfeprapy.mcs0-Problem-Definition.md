@@ -118,8 +118,7 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 `fire_combustion_efficiency`: float
 
 > Dimensionless.  
-> Combustion efficiency.
-> 0.8 as per BS EN 1991-1-2 or 1.0 as per PD 6688-1
+> Combustion efficiency (0.8 as per BS EN 1991-1-2 or 1.0 as per PD 6688-1).
 
 `fire_gamma_fi_q`: float
 
@@ -191,7 +190,7 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 `solver_tol`: float
 
 > [K]  
-> Tolerance of the temperature to be solved for. Set to 1 means convergence will be satisfied when the solved value is greater than `solver_temperature_goal-1` and less than `solver_temperature_goal+1`.
+> Tolerance of the temperature (in Kelvin) to be solved for. Set to 1 means convergence will be satisfied when the solved value is greater than `solver_temperature_goal-1` and less than `solver_temperature_goal+1`.
 
 `phi_teq`: float
 > Dimensionless.  
@@ -201,7 +200,8 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 
 `timber_exposed_area`: float
 > [m²]  
-> Exposed timber surface within the compartment. Set `timber_exposed_area` to '0' to omitt timber involvement.
+> Exposed timber surface within the compartment, includes CLT slab, glulam columns and glulam beams.
+> Set `timber_exposed_area` to '0' to omitt timber involvement.
 
 `timber_charring_rate`: float
 > [mm/min]  
