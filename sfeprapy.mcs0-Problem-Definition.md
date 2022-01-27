@@ -13,9 +13,9 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 `fire_mode`: int
 > Should be an integer from 0 to 4, inclusive.
 > To define what design fires to use:  
-> 0 - EC parametric fire only;  
+> 0 - EC parametric fire only (BS EN 1991-1-2 Parametric Fire);  
 > 1 - Travelling fire only;  
-> 2 - EC parametric fire, German Annex;  
+> 2 - EC parametric fire, German Annex (BS DIN 1991-1-2 Parametric Fire);  
 > 3 - Option 0 and 1 as above; or  
 > 4 - Option 2 and 1 as above.  
 
@@ -44,8 +44,8 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 > Height of room (floor slab to ceiling slab).
 
 `room_wall_thermal_inertia`: float
-> [J/m²/K/√s]  
-> Compartment lining thermal inertia.
+> [J/m²K√s]  
+> Compartment lining thermal inertia. Thermal inertia is the tendency of a material to resist changes in temperature, i.e. to differentiate between thermal conductivity and heat capacity.
 
 `window_width`: float
 > [m]  
@@ -81,7 +81,7 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 
 `fire_tlim`: float
 > [hour]  
-> Time for maximum gas temperature in case of fuel-controlled fire, value options can be found in Annex A EN 1991-1-2.
+> Time for maximum gas temperature in case of fuel-controlled fire, value options can be found in Annex A EN 1991-1-2 and the slow, medium and fast can be decided using BS 9999/BS 9991.
 > Slow: 25/60
 > Medium: 20/60
 > Fast: 15/60
@@ -98,12 +98,12 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 `fire_load_density`: float
 
 > [MJ/m²]  
-> Fire load density. This should be selected based on occupancy characteristics. See literature for typical values for different occupancies.
+> Fire load density. This should be selected based on occupancy characteristics. See literature for typical values for different occupancies (e.g. PD 6688-1 / BS EN 1991-1-2).
 
 `fire_hrr_density`: float
 
 > [MW/m²]  
-> Heat release rate. This should be selected based on the fuel. See literature for typical values for different occupancies.
+> Heat release rate. This should be selected based on the fuel. See literature for typical values for different occupancies (e.g. PD 6688-1 / BS EN 1991-1-2).
 
 `fire_spread_speed`: float
 
@@ -119,6 +119,7 @@ The following table summarises the parameters that are required by `sfeprapy.mcs
 
 > Dimensionless.  
 > Combustion efficiency.
+> 0.8 as per BS EN 1991-1-2 or 1.0 as per PD 6688-1
 
 `fire_gamma_fi_q`: float
 
