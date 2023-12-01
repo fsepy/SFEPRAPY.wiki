@@ -1,4 +1,4 @@
-# Welcome to the SfePrapy wiki
+# Welcome to the SFEPRAPY wiki
 
 ## Table of contents
 
